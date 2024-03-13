@@ -1,7 +1,7 @@
 ## Add installation instructions here:
 
 
-## Dependencies:
+## Dependencies/Software to Install:
 - .NET SDK
 - .NET Maui
 - JetBrains Rider (preferred) or Visual Studio
