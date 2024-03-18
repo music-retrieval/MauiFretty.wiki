@@ -1,9 +1,19 @@
 ## Add installation instructions here:
 
-
 ## Dependencies/Software to Install:
-- .NET SDK
+
+### Mac
+
+- Docker
+- .NET 8.0 SDK
 - .NET Maui
+- Xcode & command line tools
 - JetBrains Rider (preferred) or Visual Studio
-- Android Studio
-- add more later
+
+### Windows
+
+- Docker
+- .NET 8.0 SDK
+- .NET MAUI
+- Android Studio (suggested)
+- JetBrains Rider (preferred) or Visual Studio
